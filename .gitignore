@@ -1,0 +1,7 @@
+__pycache__/
+*.pth
+*.pkl
+.idea/
+.vscode/
+data/
+result_loss/
